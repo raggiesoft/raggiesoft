@@ -25,7 +25,7 @@ So I built the Windows packaging suite I always wished existed from first princi
 - **Live OS Dark Mode & Code-Level WCAG 2.2 AA**: Custom-subclassed Win32 push buttons, option cards, checkboxes, and report headers preserving native Windows UI Automation semantics (`Narrator`, `NVDA`, `JAWS`), sub-16ms `WM_SETTINGCHANGE(ImmersiveColorSet)` Light/Dark hot-swapping, `SPI_GETHIGHCONTRAST` overrides, and automated HTML5 **VPAT 2.5** reports (`--emit-vpat`).
 - **AI-Agent Native**: Plain-text comment-preserving `.rsip` projects, `.rsis` suites, and `.rsii` includes paired with compiler-emitted [`/llms-full.txt`](https://raggiesoftstudio.com/llms-full.txt) and `SKILL.md` specs (`--emit-ai-spec`).
 
-**[Explore the C++20 Source →](https://github.com/raggiesoft/installer-studio)** · **[Product Portal & Gallery (`raggiesoftstudio.com`)](https://raggiesoftstudio.com)** · **[Public Engineering Roadmap](https://raggiesoftstudio.com/roadmap)** · **[Changelog (`v0.4.1`)](https://raggiesoftstudio.com/changelog)**
+**[Explore the C++20 Source →](https://github.com/raggiesoft/installer-studio)** · **[Product Portal & Gallery (`raggiesoftstudio.com`)](https://raggiesoftstudio.com)** · **[Public Engineering Roadmap](https://raggiesoftstudio.com/roadmap)** · **[Changelog (`v0.9.2`)](https://raggiesoftstudio.com/changelog)**
 
 ---
 
@@ -33,8 +33,8 @@ So I built the Windows packaging suite I always wished existed from first princi
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[RaggieSoft Accessibility Studio](https://github.com/raggiesoft/accessibility-studio)** | `C# / .NET` · WinForms + Monaco | Source-level WCAG 2.2 AA & Revised Section 508 web engineering IDE + headless OASIS SARIF 2.1.0 CI scanner ([raggiesoftstudio.com/accessibility-studio](https://raggiesoftstudio.com/accessibility-studio)). |
-| **[RaggieSoft Help Studio & RaggieScript v1.0](https://raggiesoftstudio.com/help-studio)** | `Win32 C++20` · `LSP` · `.NET` | Zero-dependency `.CHM`/WinHelp `.HLP` decompilers, `< 5ms` Named-Pipe `F1` viewer, and gradually typed `RSWBC2` bytecode VM + JSON-RPC 2.0 LSP ([raggiesoft.dev](https://raggiesoft.dev)). |
+| **[RaggieSoft Accessibility Studio](https://github.com/raggiesoft/accessibility-studio)** | `C# / .NET 11` · WinForms + Monaco | Source-level WCAG 2.2 AA & Revised Section 508 web engineering IDE + headless OASIS SARIF 2.1.0 CI scanner ([raggiesoftstudio.com/accessibility-studio](https://raggiesoftstudio.com/accessibility-studio)). |
+| **[Help Studio, Showcase Studio & RaggieScript v1.3](https://raggiesoftstudio.com/help-studio)** | `Win32 C++20` · `LSP` · `.NET` | Zero-dependency `.CHM`/`.HLP` decompilers, Reference Portal SSG, shared C++20 2D WYSIWYG canvas, `< 5ms` `F1` IPC, and 31-namespace `RSWBC2` bytecode VM + LSP ([raggiesoft.dev](https://raggiesoft.dev)). |
 | **[Stardust Engine CMS](https://github.com/raggiesoft/stardust-engine-cms)** | `PHP 8.5` MVC · Vanilla JS SPA | Zero-database flat-file MVC framework with hierarchical JSON routing, persistent audio SPA transitions, and WCAG 2.1 AA theming. |
-| **[RaggieSoft StoreTrainer](https://github.com/raggiesoft/storetrainer)** | `VB6` · `.NET` WPF · `C++20` | Preserved pre-AI Visual Basic 6.0 desktop utility alongside its modern `.NET` WPF v2.0 edition ([storetrainer.raggiesoft.com](https://storetrainer.raggiesoft.com)). |
-| **[Engineering Portfolio](https://github.com/raggiesoft/raggiesoft-portfolio)** | `Angular 19` Zoneless Signals | Live architecture case studies across 19 decoupled production web applications ([michaelpragsdale.com](https://michaelpragsdale.com)). |
+| **[RaggieSoft StoreTrainer](https://github.com/raggiesoft/storetrainer)** | `VB6` · `.NET 11` WPF · `C++20` | Preserved pre-AI Visual Basic 6.0 desktop utility alongside its modern `.NET` WPF v2.0 edition ([storetrainer.raggiesoft.com](https://storetrainer.raggiesoft.com)). |
+| **[Engineering Portfolio](https://github.com/raggiesoft/raggiesoft-portfolio)** | `Angular 19` Zoneless Signals | Live architecture case studies across 21 decoupled production web applications ([michaelpragsdale.com](https://michaelpragsdale.com)). |
