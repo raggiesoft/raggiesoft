@@ -9,7 +9,7 @@
 
 **Install Without Limits.** Since writing my first Visual Basic 6.0 application in 1998, I spent 28 years shipping Windows software across legacy packaging suites—never finding one that didn't force a painful tradeoff between multi-gigabyte bloat, 32-bit legacy debt, opaque binary project files, steep XML boilerplate, or broken Dark Mode and screen-reader accessibility.
 
-So I built a modern Windows packaging suite from first principles: a **zero-dependency, static `/MT` native Win32 C++20** Visual IDE, relational `.msi`/`.msm`/`.mst`/`.msp` compiler, `LZMS` bootstrapper, 64-bit SQL inspector, and offline `F1` Help Viewer for **`x64`** and **`ARM64`** Windows 11—currently available in **Open Technical Preview (`v0.1.0`)**, with a Visual Studio-style **Community**, **Professional**, and **Enterprise & CI/CD** licensing model.
+So I built a modern Windows packaging suite from first principles: a **zero-dependency, static `/MT` native Win32 C++20** Visual IDE, relational `.msi`/`.msm`/`.mst`/`.msp` compiler, `LZMS` bootstrapper, 64-bit SQL inspector, and offline `F1` Help Viewer for **`x64`** and **`ARM64`** Windows 11—currently available in **Open Technical Preview (`v0.1.0`)**, with an organization-scaled **Community**, **Professional**, and **Enterprise & CI/CD** licensing model.
 
 <p align="center">
   <a href="https://raggiesoftstudio.com">
