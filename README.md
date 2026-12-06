@@ -33,7 +33,8 @@ So I built a modern Windows packaging suite from first principles: a **zero-depe
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[RaggieSoft Studio Platform](https://raggiesoftstudio.com)** | `Win32 C++20` · `.NET 11` | Unified B2B software delivery, compile-time WCAG 2.2 AA & VPAT 2.5 conformance, MPL-2.0 Prism/Capsule, and offline F1 help ([raggiesoftstudio.com](https://raggiesoftstudio.com)). |
+| **[RaggieSoft Studio Platform](https://raggiesoftstudio.com)** | `Win32 C++20` · `.NET 11` | Unified B2B software delivery (Open Technical Preview), compile-time WCAG 2.2 AA & VPAT 2.5 conformance, MPL-2.0 Prism/Capsule, and offline F1 help ([raggiesoftstudio.com](https://raggiesoftstudio.com)). |
+| **[Runebreaker: The Grand Decree](https://michaelpragsdale.com/case-studies/runebreaker-collector-delivery)** | `.NET 11` · `C++20 .MSM` · `MSI` | Flagship 60 FPS consumer game & Studio testbed battle-testing multi-runtime prerequisites, `msi.dll` Install-on-Demand level transitions, Showcase DVD-ROM `autorun.exe`, and Red Book `CD-DA` mastering. |
 | **[RaggieScript & Fin# Compiler Labs](https://raggiesoft.dev)** | `Win32 C++20` · `LSP` · `.NET` | 31-namespace `RSWBC2` bytecode VM + LSP (`raggiescript.raggiesoft.dev`) and linear-type financial compiler (`finsharp.raggiesoft.dev`). |
 | **[Stardust Engine CMS](https://github.com/raggiesoft/stardust-engine-cms)** | `PHP 8.5` MVC · Vanilla JS SPA | Zero-database flat-file MVC framework with hierarchical JSON routing, persistent audio SPA transitions, and WCAG 2.1 AA theming. |
 | **[RaggieSoft StoreTrainer](https://github.com/raggiesoft/storetrainer)** | `VB6` · `.NET 11` WPF · `C++20` | Preserved pre-AI Visual Basic 6.0 desktop utility alongside its modern `.NET` WPF v2.0 edition ([storetrainer.raggiesoft.com](https://storetrainer.raggiesoft.com)). |
